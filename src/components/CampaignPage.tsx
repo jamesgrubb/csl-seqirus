@@ -121,7 +121,7 @@ function Report() {
         {REPORT_COVER ? (
           <img
             src={REPORT_COVER}
-            alt="The Catch yourself. Not the flu. campaign report 2026, with a silver foil cover"
+            alt="The Catch Yourself. Not the Flu. campaign report 2026, with a silver foil cover"
             width={1200}
             height={1380}
             loading="lazy"
@@ -129,7 +129,7 @@ function Report() {
         ) : (
           <div className="cover-placeholder" aria-hidden="true">
             <span className="cover-placeholder__brand">CSL Seqirus</span>
-            <span className="cover-placeholder__title">Catch yourself. Not the flu.</span>
+            <span className="cover-placeholder__title">Catch Yourself. Not the Flu.</span>
             <span className="cover-placeholder__sub">Campaign report 2026</span>
           </div>
         )}
