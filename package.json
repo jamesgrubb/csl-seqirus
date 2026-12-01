@@ -10,6 +10,7 @@
     "deploy": "npm run build && wrangler pages deploy",
     "db:migrate:local": "wrangler d1 migrations apply csl-seqirus-db --local",
     "db:migrate:remote": "wrangler d1 migrations apply csl-seqirus-db --remote",
+    "r2:usage": "wrangler r2 bucket info csl-seqirus-videos",
     "typecheck": "tsc -b"
   },
   "dependencies": {
