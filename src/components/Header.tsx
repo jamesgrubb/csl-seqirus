@@ -5,7 +5,7 @@ export function Header() {
   return (
     <header className="header">
       <div className="container header__inner">
-        <a className="header__brand" {...linkProps("/")} aria-label="Catch yourself. Not the flu. Home">
+        <a className="header__brand" {...linkProps("/")} aria-label="Catch Yourself. Not the Flu. Home">
           <Logo />
         </a>
         <a
