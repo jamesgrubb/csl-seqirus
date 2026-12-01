@@ -83,7 +83,8 @@ export function Editable({ as: Tag = "span", value, onSave, label, className = "
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState<string | null>(null);
 
-  if (!editor) return <Tag className={className}>{value}</Tag>;
+  // Empty fields stay hidden for visitors; editors still get the box to fill in.
+  if (!editor) return value ? <Tag className={className}>{value}</Tag> : null;
 
   return (
     <Tag

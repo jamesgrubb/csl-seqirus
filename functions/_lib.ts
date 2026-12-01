@@ -34,7 +34,9 @@ export const VIDEO_SELECT = `
   FROM videos v LEFT JOIN categories c ON c.slug = v.category
   WHERE v.published = 1`;
 
-const mediaUrl = (key: string) => `/media/${key.split("/").map(encodeURIComponent).join("/")}`;
+// Keys are R2 object keys, served through /media. A key starting with "/" is a file in public/ instead.
+const mediaUrl = (key: string) =>
+  key.startsWith("/") ? key : `/media/${key.split("/").map(encodeURIComponent).join("/")}`;
 
 export function toVideo(row: VideoRow): Video {
   return {

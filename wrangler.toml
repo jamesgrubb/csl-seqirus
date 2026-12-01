@@ -17,8 +17,8 @@ database_id = "5d1f3b04-e887-4b21-9fe0-927129883409"
 migrations_dir = "migrations"
 
 # Video files + poster images
-# R2 must first be enabled in the Cloudflare dashboard (R2 Object Storage → Get started).
-# Then: npx wrangler r2 bucket create csl-seqirus-videos  → uncomment below and redeploy.
-# [[r2_buckets]]
-# binding = "VIDEOS"
-# bucket_name = "csl-seqirus-videos"
+# Upload with: npx wrangler r2 object put csl-seqirus-videos/videos/<file>.mp4 --file <path> --remote
+# Free tier is 10 GB of storage; check usage with: npm run r2:usage
+[[r2_buckets]]
+binding = "VIDEOS"
+bucket_name = "csl-seqirus-videos"
