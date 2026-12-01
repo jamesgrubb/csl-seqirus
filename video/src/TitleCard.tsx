@@ -5,7 +5,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { colors, cutBand, font } from "./brand";
+import { colors, cutBand, font, weights } from "./brand";
 
 export type TitleCardProps = {
   title: string;
@@ -28,12 +28,12 @@ export const TitleCard: React.FC<TitleCardProps> = ({ title, subtitle }) => {
   });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: colors.paper, fontFamily: font }}>
+    <AbsoluteFill style={{ backgroundColor: colors.white, fontFamily: font }}>
       <AbsoluteFill
         style={{
-          backgroundColor: colors.stone100,
+          backgroundColor: colors.gray1,
           height: "62%",
-          clipPath: cutBand(140),
+          clipPath: cutBand(1920),
           transform: `translateY(${(band - 1) * 100}%)`,
         }}
       />
@@ -57,10 +57,10 @@ export const TitleCard: React.FC<TitleCardProps> = ({ title, subtitle }) => {
           style={{
             margin: 0,
             fontSize: 120,
-            fontWeight: 300,
-            letterSpacing: -3,
+            fontWeight: weights.headline,
+            letterSpacing: -1.5,
             lineHeight: 1.1,
-            color: colors.ink,
+            color: colors.black,
           }}
         >
           {title}
@@ -69,9 +69,9 @@ export const TitleCard: React.FC<TitleCardProps> = ({ title, subtitle }) => {
           style={{
             margin: "32px 0 0",
             fontSize: 44,
-            fontWeight: 300,
+            fontWeight: weights.body,
             letterSpacing: 0.5,
-            color: colors.inkBody,
+            color: colors.black,
           }}
         >
           {subtitle}
