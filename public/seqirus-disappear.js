@@ -170,10 +170,10 @@ function drawQR(c,x,y,q,light){
 function drawSignoff(c,blink){
   const {W,H,m,k}=L,f1=44*k,f2=25*k,q=168*k,lg=44*k,g=14*k;
   setFont(c,f2,TH().sub);const w3=c.measureText('Scan the QR code for more').width;
-  hf(c,f1);const w1=c.measureText('catch yourself.').width;
+  hf(c,f1);const w1=c.measureText('Catch Yourself.').width;
   const bw=Math.max(w3,w1+f1*0.3),x=W-m-bw,h=f1*0.95*2+f2*1.4+g+q+g*1.4+lg;let y=H-m*0.9-h+f1*0.82;
-  c.fillStyle=TH().acc;c.fillText('catch yourself.',x,y);if(blink)c.fillRect(x+w1+f1*0.14,y-f1*0.82,Math.max(2,f1*0.08),f1);
-  y+=f1*0.95;c.fillStyle=TH().sink;c.fillText('not the flu.',x,y);
+  c.fillStyle=TH().acc;c.fillText('Catch Yourself.',x,y);if(blink)c.fillRect(x+w1+f1*0.14,y-f1*0.82,Math.max(2,f1*0.08),f1);
+  y+=f1*0.95;c.fillStyle=TH().sink;c.fillText('Not the Flu.',x,y);
   setFont(c,f2,TH().sub);y+=f2*1.4;c.fillText('Scan the QR code for more',x,y);
   y+=g;drawQR(c,x,y,q);y+=q+g*1.4;
   const ws=bw*0.72/(1015-265);c.save();c.translate(x-265*ws,y-227*ws+lg*0.05);c.scale(ws,ws);c.fillStyle=RED;c.fill(WM,'evenodd');c.restore();

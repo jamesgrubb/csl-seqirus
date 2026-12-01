@@ -3,7 +3,7 @@ import type { SiteContent, VideoPatch } from "../shared/types";
 
 // Fallback copy for when a content key is missing from the database (matches migrations/0004 and 0005).
 const DEFAULT_CONTENT: SiteContent = {
-  "hero.title": "Catch yourself. Not the flu.",
+  "hero.title": "Catch Yourself. Not the Flu.",
   "intro.text":
     "“It’s only flu”, “I’ll be fine” “it’s on my list” “I’ll book my flu jab later” – a few familiar words can be all it takes for your flu jab to slip down the list. Next time you hear yourself saying one of them, take a moment to catch yourself and act now.",
   "familiar.title": "Sound familiar?",
