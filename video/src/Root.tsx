@@ -15,7 +15,7 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         defaultProps={{
           name: "Ruth Clark",
-          caption: "Retired teacher, Bristol",
+          caption: "Practising frontline healthworker",
           // Ruth's panel in the call recording; the 1px light fringe on each
           // edge is trimmed off. Cropped from just above her head, which drops
           // the empty wall at the top.
